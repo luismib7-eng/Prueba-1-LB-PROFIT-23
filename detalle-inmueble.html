@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LB PROFIT 23 - Detalle de Inmueble</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="assets/images/lbprofit23_logo.png" alt="LB PROFIT 23 Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="propiedades.html?operacion=venta">Venta</a></li>
+                    <li><a href="propiedades.html?operacion=renta">Renta</a></li>
+                    <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+                <a href="#" class="btn-primary">Agendar Cita</a>
+            </nav>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="property-detail-section">
+            <div class="container">
+                <div class="property-gallery">
+                    <!-- Galería de fotos se cargará aquí con JS -->
+                </div>
+                <div class="property-info-agent">
+                    <div class="property-main-info">
+                        <h1 id="property-title"></h1>
+                        <p class="property-price" id="property-price"></p>
+                        <div class="property-icons">
+                            <span id="property-area"></span>
+                            <span id="property-bedrooms"></span>
+                            <span id="property-bathrooms"></span>
+                            <span id="property-parking"></span>
+                        </div>
+                        <div class="tabs">
+                            <button class="tab-button active" data-tab="description">Descripción</button>
+                            <button class="tab-button" data-tab="details">Detalles</button>
+                            <button class="tab-button" data-tab="location">Ubicación</button>
+                        </div>
+                        <div id="description" class="tab-content active">
+                            <p id="property-description"></p>
+                        </div>
+                        <div id="details" class="tab-content">
+                            <table id="property-details-table">
+                                <!-- Detalles técnicos se cargarán aquí con JS -->
+                            </table>
+                        </div>
+                        <div id="location" class="tab-content">
+                            <div id="property-map"></div>
+                        </div>
+                    </div>
+                    <aside class="agent-contact-form">
+                        <div class="agent-info">
+                            <img src="assets/images/agent-placeholder.jpg" alt="Agente" id="agent-photo">
+                            <h3 id="agent-name"></h3>
+                        </div>
+                        <form id="contact-agent-form">
+                            <h3>Contactar Agente</h3>
+                            <input type="text" placeholder="Nombre" required>
+                            <input type="email" placeholder="Email" required>
+                            <input type="tel" placeholder="Teléfono">
+                            <textarea placeholder="Hola, estoy interesado en esta propiedad." required></textarea>
+                            <button type="submit" class="btn-primary">Contactar Agente</button>
+                        </form>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-col logo-col">
+                <img src="assets/images/lbprofit23_logo_footer.png" alt="LB PROFIT 23 Logo">
+                <p>LB PROFIT 23</p>
+            </div>
+            <div class="footer-col contact-info">
+                <h3>Contacto</h3>
+                <p>Dirección: Calle Ficticia #123, Ciudad, País</p>
+                <p>Teléfono: +52 55 1234 5678</p>
+                <p>Email: info@lbprofit23.com</p>
+            </div>
+            <div class="footer-col social-links">
+                <h3>Síguenos</h3>
+                <ul>
+                    <li><a href="#"><img src="assets/images/icon-instagram.png" alt="Instagram"></a></li>
+                    <li><a href="#"><img src="assets/images/icon-facebook.png" alt="Facebook"></a></li>
+                    <li><a href="#"><img src="assets/images/icon-linkedin.png" alt="LinkedIn"></a></li>
+                </ul>
+            </div>
+            <div class="footer-col sitemap">
+                <h3>Mapa del Sitio</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="propiedades.html?operacion=venta">Venta</a></li>
+                    <li><a href="propiedades.html?operacion=renta">Renta</a></li>
+                    <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 LB PROFIT 23. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/properties.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
+

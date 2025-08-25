@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LB PROFIT 23 - Propiedades</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="assets/images/lbprofit23_logo.png" alt="LB PROFIT 23 Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="propiedades.html?operacion=venta">Venta</a></li>
+                    <li><a href="propiedades.html?operacion=renta">Renta</a></li>
+                    <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+                <a href="#" class="btn-primary">Agendar Cita</a>
+            </nav>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="properties-listing-section">
+            <div class="container">
+                <aside class="sidebar-filters">
+                    <h2>Filtros de Búsqueda</h2>
+                    <form id="filter-form">
+                        <div class="filter-group">
+                            <label for="keyword">Palabra clave:</label>
+                            <input type="text" id="keyword" placeholder="Ej. 'Piscina', 'Vista al mar'">
+                        </div>
+                        <div class="filter-group">
+                            <label for="price-range">Rango de precios:</label>
+                            <div class="price-inputs">
+                                <input type="number" id="min-price" placeholder="Mínimo">
+                                <input type="number" id="max-price" placeholder="Máximo">
+                            </div>
+                        </div>
+                        <div class="filter-group">
+                            <label for="operacion">Tipo de Operación:</label>
+                            <select id="operacion">
+                                <option value="">Todos</option>
+                                <option value="venta">Venta</option>
+                                <option value="renta">Renta</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="tipo-inmueble">Tipo de Inmueble:</label>
+                            <select id="tipo-inmueble">
+                                <option value="">Todos</option>
+                                <option value="casa">Casa</option>
+                                <option value="departamento">Departamento</option>
+                                <option value="loft">Loft</option>
+                                <option value="terreno">Terreno</option>
+                                <option value="oficina">Oficina</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label for="habitaciones">Habitaciones:</label>
+                            <input type="number" id="habitaciones" min="0">
+                        </div>
+                        <div class="filter-group">
+                            <label for="banos">Baños:</label>
+                            <input type="number" id="banos" min="0">
+                        </div>
+                        <div class="filter-group">
+                            <label>Amenidades:</label>
+                            <div class="amenities-checkboxes">
+                                <input type="checkbox" id="alberca" value="Alberca"><label for="alberca">Alberca</label>
+                                <input type="checkbox" id="gimnasio" value="Gimnasio"><label for="gimnasio">Gimnasio</label>
+                                <input type="checkbox" id="seguridad" value="Seguridad 24/7"><label for="seguridad">Seguridad 24/7</label>
+                                <input type="checkbox" id="estacionamiento" value="Estacionamiento"><label for="estacionamiento">Estacionamiento</label>
+                                <input type="checkbox" id="jardin" value="Jardín"><label for="jardin">Jardín</label>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-primary">Aplicar Filtros</button>
+                        <button type="reset" class="btn-secondary">Limpiar Filtros</button>
+                    </form>
+                </aside>
+                <section class="property-results">
+                    <div class="sort-options">
+                        <label for="sort-by">Ordenar por:</label>
+                        <select id="sort-by">
+                            <option value="precio-desc">Precio (Mayor a Menor)</option>
+                            <option value="precio-asc">Precio (Menor a Mayor)</option>
+                            <option value="mas-recientes">Más Recientes</option>
+                        </select>
+                    </div>
+                    <div class="property-grid" id="property-results-grid">
+                        <!-- Resultados de propiedades se cargarán aquí con JS -->
+                    </div>
+                    <div class="pagination">
+                        <!-- Paginación se cargará aquí con JS -->
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-col logo-col">
+                <img src="assets/images/lbprofit23_logo_footer.png" alt="LB PROFIT 23 Logo">
+                <p>LB PROFIT 23</p>
+            </div>
+            <div class="footer-col contact-info">
+                <h3>Contacto</h3>
+                <p>Dirección: Calle Ficticia #123, Ciudad, País</p>
+                <p>Teléfono: +52 55 1234 5678</p>
+                <p>Email: info@lbprofit23.com</p>
+            </div>
+            <div class="footer-col social-links">
+                <h3>Síguenos</h3>
+                <ul>
+                    <li><a href="#"><img src="assets/images/icon-instagram.png" alt="Instagram"></a></li>
+                    <li><a href="#"><img src="assets/images/icon-facebook.png" alt="Facebook"></a></li>
+                    <li><a href="#"><img src="assets/images/icon-linkedin.png" alt="LinkedIn"></a></li>
+                </ul>
+            </div>
+            <div class="footer-col sitemap">
+                <h3>Mapa del Sitio</h3>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="propiedades.html?operacion=venta">Venta</a></li>
+                    <li><a href="propiedades.html?operacion=renta">Renta</a></li>
+                    <li><a href="quienes-somos.html">Quiénes Somos</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 LB PROFIT 23. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/properties.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
+
